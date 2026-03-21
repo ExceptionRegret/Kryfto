@@ -3,6 +3,9 @@
   <img src="assets/logo.png" alt="Kryfto Logo" width="280" />
 
   <h1>Kryfto</h1>
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=github-sponsors)](https://github.com/sponsors/ExceptionRegret)
+
   <p><strong>The Production-Grade Browser Data Collection Runtime</strong></p>
   
   [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
