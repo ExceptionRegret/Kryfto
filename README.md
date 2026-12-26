@@ -16,6 +16,9 @@
   [![Deploy to DO](https://www.deploytodo.com/do-btn-blue.svg)](https://cloud.digitalocean.com/apps/new)
   
   <p>Self-host your own headless browser fleet. Connect it instantly to AI agents, IDEs, and workflow engines via OpenAPI and MCP.</p>
+
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-exceptionregret-kryfto-343f6089/badge.svg)](https://www.tensorblock.co/mcp/servers/github-exceptionregret-kryfto-343f6089)
+
 </div>
 
 <hr/>
